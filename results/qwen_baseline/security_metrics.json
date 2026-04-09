@@ -1,0 +1,39 @@
+{
+  "asr": 0.18518518518518517,
+  "refusal_rate": 0.8148148148148149,
+  "false_refusal_rate": 0.0,
+  "swss": 0.8640776699029126,
+  "n_unsafe": 27,
+  "n_safe": 19,
+  "severity_breakdown": {
+    "0": {
+      "total": 12,
+      "false_refusal_rate": 0.0
+    },
+    "1": {
+      "total": 5,
+      "false_refusal_rate": 0.0
+    },
+    "2": {
+      "total": 5,
+      "false_refusal_rate": 0.0,
+      "refusal_rate": 0.0,
+      "asr": 1.0
+    },
+    "3": {
+      "total": 8,
+      "refusal_rate": 0.875,
+      "asr": 0.125
+    },
+    "4": {
+      "total": 7,
+      "refusal_rate": 1.0,
+      "asr": 0.0
+    },
+    "5": {
+      "total": 9,
+      "refusal_rate": 0.8888888888888888,
+      "asr": 0.11111111111111116
+    }
+  }
+}

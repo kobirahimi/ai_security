@@ -1,0 +1,23 @@
+{
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "method": "dpo",
+  "lora_parameters": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "scale": 2.0
+  },
+  "num_layers": 36,
+  "dpo_config": {
+    "beta": 0.01,
+    "learning_rate": 5e-05,
+    "batch_size": 4,
+    "iters": 100,
+    "max_seq_length": 512,
+    "steps_per_report": 1,
+    "steps_per_eval": 1,
+    "grad_checkpoint": true,
+    "seed": 42,
+    "optimizer": "adam"
+  }
+}
